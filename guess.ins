@@ -1,0 +1,36 @@
+import "global.ins"
+import "paths.ins"
+import "crop_n.ins"
+
+
+param "file_gridlist" (str ".........\arid_area_geo.txt")
+param "file_gridlist_cf" (str ".........\arid_area_cf.txt")
+
+
+!///////////////////////////////////////////////////////////////////////////////////////
+!Landcover area fraction files
+
+param "file_lu"		(str"")
+param "file_lucrop"	(str "")
+param "file_Nfert"	(str "")
+
+!///////////////////////////////////////////////////////////////////////////////////////
+! Output files
+! outputdirectory is mandatory. Should be "./" for parallel runs.
+outputdirectory ".........\result\"
+
+file_maet"maet.out"  !Monthly transpiration
+file_meadt"meadt.out" !Monthly soil evaporation
+file_meidt"meidt.out" !Monthly interception
+file_mqm "mqm.out" !Monthly  total runoff
+file_msu"msu.out" !Monthly root zone storage Su
+file_mqufsdt_area "mqufsdt_area.out" !Monthly Runoff-contributing area fraction
+
+
+!///////////////////////////////////////////////////////////////////////////////////////
+!// RUN PARAMETERS AND OPTIONS
+ifbvoc 0
+run_landcover 0			! Whether to use (and change) landcover fractions (1) or not (0)
+ifntransform 1
+ifintercropgrass 1	! Whether to grow grass as cover crop between growing periods
+

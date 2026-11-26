@@ -1,0 +1,71 @@
+!\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+! Forcing Data & gridlists
+!
+param "file_co2"      (str "........\co2_1901_2100_SSP126.txt")
+
+! N deposition (blank string to use constant pre-industrial level of 2 kgN\ha\year)
+param "file_nhdrydep"     (str "........\LPJ.input.1901.2100.126.nhdrydep.trendfix.nc")
+param "variable_nhdry" (str "NH4_dry")
+
+param "file_nhwetdep"     (str "........\LPJ.input.1901.2100.126.nhwetdep.trendfix.nc")
+param "variable_nhwet" (str "NH4_wet")
+
+param "file_nodrydep"     (str "........\LPJ.input.1901.2100.126.nodrydep.trendfix.nc")
+param "variable_nodry" (str "NO3_dry")
+
+param "file_nowetdep"     (str "........\LPJ.input.1901.2100.126.nowetdep.trendfix.nc")
+param "variable_nowet" (str "NO3_wet")
+
+
+! cilame 
+param "file_temp"    (str "...........\gfdl-esm4_temp_1980-01-16_to_2024-12-16.nc")
+param "variable_temp" (str "temp")
+
+param "file_prec"     (str "...........\gfdl-esm4_prec_1980-01-16_to_2024-12-16.nc")
+param "variable_prec" (str "prec")
+
+param "file_insol"     (str "...........\gfdl-esm4_insol_1980-01-16_to_2024-12-16.nc")
+param "variable_insol" (str "insol")
+
+param "file_wind" (str "...........\gfdl-esm4_wind_1980-01-16_to_2024-12-16.nc")
+param "variable_wind"  (str "wind")
+
+param "file_relhum" (str "...........\gfdl-esm4_relativehum_1980-01-16_to_2024-12-16.nc")
+param "variable_relhum"(str "relativehum")
+
+! Needed if relative humidity is not supplied
+param "file_pres"     (str "")
+param "variable_pres" (str "")
+
+! Needed if relative humidity is not supplied
+param "file_specifichum" (str "")
+param "variable_specifichum" (str "")
+
+! Wet days can only be used with monthly precipitation
+param "file_wetdays"     (str "...........\gfdl-esm4_wetdays_1980-01-16_to_2024-12-16.nc")
+param "variable_wetdays" (str "wetdays")
+
+
+! Min\max temp is required for BVOC,
+! if BVOC is switched off these can be set to ""
+
+param "file_min_temp"      (str "...........\gfdl-esm4_min_temp_1980-01-16_to_2024-12-16.nc")
+param "variable_min_temp"  (str "min_temp")
+
+param "file_max_temp"      (str "...........\gfdl-esm4_max_temp_1980-01-16_to_2024-12-16.nc")
+param "variable_max_temp"  (str "max_temp")
+
+
+! SIMFIRE-BLAZE related files
+param "file_simfire"  (str "........\SimfireInput.bin")
+
+! Soil map
+param "file_soildata" (str "........\soilmap_center_interpolated.dat")
+param "file_Sumax_Su_a" (str "........\SUMAX_Su_a.txt")
+param "file_CFMAX" (str "........\CFMAX.txt")
+param "file_AWC" (str "........\AWC.txt") !SUMAX\AWC=ROOTDEPTH
+param "file_Tt" (str "........Tt.txt")
+param "file_LP" (str "........\LP.txt")
+param "file_D" (str "........\D.txt")
+param "file_kf" (str "........\kf.txt")
+param "file_ks" (str "........\ks.txt")
